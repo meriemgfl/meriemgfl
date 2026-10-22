@@ -8,7 +8,6 @@ I enjoy solving problems, turning ideas into practical projects, and understandi
 
 I'm currently focusing on:
 
-- 🐍 Python & Flask
 - 🌐 REST APIs & HTTP
 - 🗄️ Databases & SQL
 - 🐘 PHP & Laravel
@@ -28,7 +27,7 @@ A REST API for creating, updating, and tracking job applications.
 
 ### 🌐 Developer Portfolio
 
-A personal developer portfolio built with Flask and deployed to Render.
+A personal developer portfolio built with Flask with the help of ChatGPT and deployed to Render.
 
 **Tech:** Python · Flask · Jinja2 · HTML · CSS
 
@@ -38,8 +37,6 @@ A personal developer portfolio built with Flask and deployed to Render.
 
 ### Backend
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
@@ -54,7 +51,7 @@ A personal developer portfolio built with Flask and deployed to Render.
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 
 ---
 
