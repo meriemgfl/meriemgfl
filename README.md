@@ -15,23 +15,25 @@ I'm currently focusing on:
 - ⚙️ DevOps & deployment
 - 🧪 Testing and software quality
 
+
 ---
 
 ## 🚀 Featured Projects
 
-### 💼 Job Application Tracker API
+### ♻️ [Fly-Tipping API](https://github.com/meriemgfl/fly-tipping-api)
 
-A REST API for creating, updating, and tracking job applications.
+A backend API project focused on fly-tipping, built with Laravel. Developed to demonstrate PHP backend development, API architecture and working with Laravel's ecosystem.
 
-**Tech:** Python · Flask · REST API · SQLite
+**Tech:** PHP 8.3 · Laravel 13 · Laravel Sanctum · Pest
 
-### 🌐 Developer Portfolio
+### 🌐 [Developer Portfolio](https://github.com/meriemgfl/python-portfolio)
 
-A personal developer portfolio built with Flask with the help of ChatGPT and deployed to Render.
+A personal developer portfolio built with Python and Flask, featuring dynamic project pages, contact form validation, Docker containerisation and an automated CI/CD pipeline for deployment to Render.
 
-**Tech:** Python · Flask · Jinja2 · HTML · CSS
+**Tech:** Python · Flask · Jinja2 · HTML · CSS · pytest · Docker · GitHub Actions · Render
 
 ---
+
 
 ## 🛠️ Technologies
 
